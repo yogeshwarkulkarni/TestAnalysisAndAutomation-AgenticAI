@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-USER_EMAIL = "yp.kulkarni123@gmail.com"
+USER_EMAIL = os.getenv("JIRA_USER_EMAIL")
 API_TOKEN = os.getenv("JIRA_API_TOKEN")
 
 credentials = f"{USER_EMAIL}:{API_TOKEN}"

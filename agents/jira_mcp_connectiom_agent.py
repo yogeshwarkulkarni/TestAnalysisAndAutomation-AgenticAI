@@ -13,7 +13,7 @@ async def main():
     client = OpenAIChatClient(model=os.getenv("OPENAI_MODEL"),
                               api_key=os.getenv("OPENAI_API_KEY"))
 
-    USER_EMAIL = "yp.kulkarni123@gmail.com"
+    USER_EMAIL = os.getenv("JIRA_USER_EMAIL")
     API_TOKEN = os.getenv("JIRA_API_TOKEN")
 
     credentials = f"{USER_EMAIL}:{API_TOKEN}"
